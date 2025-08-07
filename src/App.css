@@ -1,0 +1,16 @@
+/* 移除限制宽度和居中的样式 */
+#root {
+  width: 100%;
+  height: 100vh;
+}
+
+/* 保留logo相关样式，但调整为适合管理系统的样式 */
+.logo {
+  height: 32px;
+  margin: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 移除其他不需要的样式 */
